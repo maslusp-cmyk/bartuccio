@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" role="img" aria-label="Bartuccio Consultoria">
+  <defs>
+    <linearGradient id="cobaltV3" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#162447"/>
+    </linearGradient>
+    <linearGradient id="sapphireRibbon" x1="6" y1="7" x2="24" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7.5" fill="url(#cobaltV3)"/>
+  <!-- Modern geometric ribbon accent -->
+  <path d="M8.5 7.5H12.2V24.5H8.5V7.5Z" fill="url(#sapphireRibbon)"/>
+  <!-- Clean modern architectural B monogram -->
+  <path d="M12.2 7.5H18.1C21.05 7.5 23.05 9.15 23.05 11.7C23.05 13.5 21.95 14.85 20.25 15.4C22.4 15.95 23.8 17.6 23.8 19.9C23.8 22.75 21.5 24.5 18.15 24.5H12.2V21.75H17.85C19.65 21.75 20.75 20.85 20.75 19.35C20.75 17.85 19.65 16.95 17.85 16.95H12.2V14.35H17.55C19.15 14.35 20.1 13.5 20.1 12.15C20.1 10.8 19.15 10.1 17.55 10.1H12.2V7.5Z" fill="#FFFFFF"/>
+</svg>

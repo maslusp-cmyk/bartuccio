@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="40" viewBox="0 0 236 40" fill="none" role="img" aria-label="Bartuccio Consultoria">
+  <defs>
+    <linearGradient id="markCobalt" x1="2" y1="3" x2="36" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#162447"/>
+    </linearGradient>
+    <linearGradient id="ribbonBlue" x1="10" y1="10" x2="15" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <!-- Clean modern rounded cobalt & sapphire architectural mark -->
+  <rect x="2" y="3" width="34" height="34" rx="8" fill="url(#markCobalt)"/>
+  <path d="M10.5 10.5H14.5V29.5H10.5V10.5Z" fill="url(#ribbonBlue)"/>
+  <path d="M14.5 10.5H20.9C24.2 10.5 26.4 12.35 26.4 15.15C26.4 17.15 25.2 18.65 23.3 19.25C25.7 19.85 27.25 21.7 27.25 24.3C27.25 27.5 24.7 29.5 20.95 29.5H14.5V26.45H20.65C22.65 26.45 23.85 25.45 23.85 23.75C23.85 22.05 22.65 21.05 20.65 21.05H14.5V18.15H20.3C22.05 18.15 23.15 17.2 23.15 15.7C23.15 14.2 22.05 13.4 20.3 13.4H14.5V10.5Z" fill="#FFFFFF"/>
+
+  <!-- Clean Modern Geometric Sans Wordmark -->
+  <text x="47" y="21.5" fill="#162447" font-family="'Manrope', 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="-0.3">Bartuccio</text>
+  <text x="47.5" y="33" fill="#1E40AF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="9.2" font-weight="600" letter-spacing="2.35">CONSULTORIA</text>
+</svg>

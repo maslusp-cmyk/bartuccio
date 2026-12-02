@@ -1,0 +1,18 @@
+{
+  "name": "Bartuccio Consultoria — Finanças claras. Decisões seguras.",
+  "short_name": "Bartuccio",
+  "description": "Consultoria econômico-financeira e treinamentos em finanças de negócios para empresas Mid-Market (R$ 4M a R$ 50M) desde 2014.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#162447",
+  "icons": [
+    {
+      "src": "assets/images/favicon-v3.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
